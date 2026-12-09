@@ -1,0 +1,31 @@
+Test Case 5: Single Path
+Dimensions: 5 x 5
+Layout: 0000011110100101010010001
+Start: (0,0)
+End: (2,2)
+
+Grid:
+|S|| || || || |
+|X||X||X||X|| |
+|X|| ||E||X|| |
+|X|| ||X|| || |
+|X|| || || ||X|
+
+Expected BFS: rrrrdddldlluur
+Path length: 14
+Valid path: true
+
+Actual BFS: rrrrdddldlluur
+Path length: 14
+Valid path: true
+
+Expected DFS: rrrrdddldlluur
+Path length: 14
+Valid path: true
+
+Actual DFS: rrrrdddldlluur
+Path length: 14
+Valid path: true
+
+BFS matches expected: true
+DFS matches expected: true

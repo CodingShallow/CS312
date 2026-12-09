@@ -1,0 +1,28 @@
+Test Case 1: Straight Path
+Dimensions: 2 x 5
+Layout: 0000011110
+Start: (0,0)
+End: (1,4)
+
+Grid:
+|S|| || || || |
+|X||X||X||X||E|
+
+Expected BFS: rrrrd
+Path length: 5
+Valid path: true
+
+Actual BFS: rrrrd
+Path length: 5
+Valid path: true
+
+Expected DFS: rrrrd
+Path length: 5
+Valid path: true
+
+Actual DFS: rrrrd
+Path length: 5
+Valid path: true
+
+BFS matches expected: true
+DFS matches expected: true

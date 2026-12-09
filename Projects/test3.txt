@@ -1,0 +1,29 @@
+Test Case 3: No Path
+Dimensions: 3 x 3
+Layout: 011010111
+Start: (0,0)
+End: (1,2)
+
+Grid:
+|S||X||X|
+| ||X||E|
+|X||X||X|
+
+Expected BFS: No path
+Path length: 0
+Valid path: false
+
+Actual BFS: No path
+Path length: 0
+Valid path: false
+
+Expected DFS: No path
+Path length: 0
+Valid path: false
+
+Actual DFS: No path
+Path length: 0
+Valid path: false
+
+BFS matches expected: true
+DFS matches expected: true

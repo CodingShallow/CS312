@@ -1,0 +1,30 @@
+Test Case 4: Multiple Paths
+Dimensions: 4 x 4
+Layout: 0000010000001000
+Start: (0,0)
+End: (3,3)
+
+Grid:
+|S|| || || |
+| ||X|| || |
+| || || || |
+|X|| || ||E|
+
+Expected BFS: ddrdrr
+Path length: 6
+Valid path: true
+
+Actual BFS: ddrdrr
+Path length: 6
+Valid path: true
+
+Expected DFS: ddrdruuurddd
+Path length: 12
+Valid path: true
+
+Actual DFS: ddrdruuurddd
+Path length: 12
+Valid path: true
+
+BFS matches expected: true
+DFS matches expected: true
